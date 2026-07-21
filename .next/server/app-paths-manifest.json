@@ -1,6 +1,5 @@
 {
+  "/api/articles/route": "app/api/articles/route.js",
   "/page": "app/page.js",
-  "/password-checker/page": "app/password-checker/page.js",
-  "/api/events/route": "app/api/events/route.js",
-  "/api/articles/route": "app/api/articles/route.js"
+  "/api/events/route": "app/api/events/route.js"
 }

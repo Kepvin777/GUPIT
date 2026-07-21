@@ -166,8 +166,11 @@ footer { background: #102f23; color: white; padding: 80px max(7vw, 40px) 25px; }
 @media (max-width: 900px) {
   .navbar { height: 70px; }
   .menu-button { display: block; z-index: 12; }
-  .nav-links { display: flex; visibility: hidden; opacity: 0; pointer-events: none; position: fixed; inset: 0; background: var(--forest); flex-direction: column; justify-content: center; gap: 24px; font-size: 19px; z-index: 11; transition: opacity .2s ease, visibility .2s ease; }
+  .nav-links { display: flex; visibility: hidden; opacity: 0; pointer-events: none; position: fixed; inset: 0; padding: 88px 28px 40px; overflow-y: auto; background: rgba(10, 43, 30, .78); backdrop-filter: blur(18px) saturate(120%); -webkit-backdrop-filter: blur(18px) saturate(120%); flex-direction: column; justify-content: center; gap: 24px; font-size: 19px; z-index: 11; transition: opacity .28s ease, visibility .28s ease, backdrop-filter .28s ease; }
   .nav-links.open { visibility: visible; opacity: 1; pointer-events: auto; }
+  .nav-links.open a { animation: mobileNavIn .42s ease both; }
+  .nav-links.open a:nth-child(2) { animation-delay: .035s; }.nav-links.open a:nth-child(3) { animation-delay: .07s; }.nav-links.open a:nth-child(4) { animation-delay: .105s; }.nav-links.open a:nth-child(5) { animation-delay: .14s; }.nav-links.open a:nth-child(6) { animation-delay: .175s; }.nav-links.open a:nth-child(7) { animation-delay: .21s; }.nav-links.open a:nth-child(8) { animation-delay: .245s; }
+  @keyframes mobileNavIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
   .hero { min-height: 760px; height: auto; padding-top: 90px; align-items: flex-start; }
   .hero-content { width: 100%; padding: 50px 26px 390px; margin: 0; }
   .hero-visual { inset: auto 0 0 0; height: 440px; }
