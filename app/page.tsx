@@ -52,6 +52,14 @@ const services = [
 
 const news = [
   {
+    id: "pembuatan-aquaponik-limbah",
+    date: "17 JUL 2026",
+    category: "Lingkungan",
+    title: "Pembuatan Aquaponik dalam Rangka Pemanfaatan Limbah serta Penghematan Ruang",
+    color: "green",
+    image: "/images/aquaponik-limbah-gupit.jpeg",
+  },
+  {
     id: "posyandu-balita-gupit",
     date: "07 JUL 2026",
     category: "Kesehatan",

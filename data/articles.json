@@ -1,5 +1,14 @@
 [
   {
+    "id": "pembuatan-aquaponik-limbah",
+    "title": "Pembuatan Aquaponik dalam Rangka Pemanfaatan Limbah serta Penghematan Ruang",
+    "category": "Lingkungan",
+    "date": "2026-07-17",
+    "excerpt": "Pembuatan aquaponik sederhana memanfaatkan kembali limbah botol plastik sekaligus menghadirkan solusi budidaya ikan dan tanaman yang hemat ruang.",
+    "image": "/images/aquaponik-limbah-gupit.jpeg",
+    "status": "published"
+  },
+  {
     "id": "posyandu-balita-gupit",
     "title": "Kegiatan Posyandu Balita Dusun Gupit",
     "category": "Kesehatan",
